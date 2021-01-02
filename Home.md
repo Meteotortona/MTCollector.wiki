@@ -1,1 +1,1 @@
-Welcome to the MTCollector wiki!
+![](https://github.com/Meteotortona/MTCollector/blob/main/MTCollector_logo.png)
