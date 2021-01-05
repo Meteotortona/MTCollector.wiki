@@ -4,7 +4,9 @@ English version [here](https://github.com/Meteotortona/MTCollector/wiki#mtcollec
 
 # MTCollector
 
-MTCollector è un collettore e visualizzatore di dati meteo e di inquinamento sviluppato da Meteotortona. L'obiettivo è quello di memorizzare tutti i dati derivanti dalle stazioni di rilevamento in un unico punto, visualizzarli e confrontarli. 
+MTCollector è un collettore e visualizzatore di dati meteo e di inquinamento sviluppato da Meteotortona. L'obiettivo è quello di memorizzare tutti i dati derivanti dalle stazioni di rilevamento in un unico punto, visualizzarli, confrontarli e mantenere uno storico facilmente accessibile in formato digitale.
+
+ 
 
 
 # MTCollector (English)
